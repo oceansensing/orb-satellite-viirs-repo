@@ -10,8 +10,9 @@ on:
         description: 'Rebuild even if the probe says the tree is current'
         type: boolean
         default: false
-  schedule:
-    - cron: '33 3,9,15,21 * * *'
+  # Paused 2026-12-10: the source's dataset is gone; the last publish stays served.
+  # schedule:
+  #   - cron: '33 3,9,15,21 * * *'
 
 permissions: {}
 
